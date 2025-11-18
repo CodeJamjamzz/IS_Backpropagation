@@ -1,0 +1,17 @@
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\bin\Debug\net8.0-windows\Backpropagation_Activity.exe
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\bin\Debug\net8.0-windows\Backpropagation_Activity.deps.json
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\bin\Debug\net8.0-windows\Backpropagation_Activity.runtimeconfig.json
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\bin\Debug\net8.0-windows\Backpropagation_Activity.dll
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\bin\Debug\net8.0-windows\Backpropagation_Activity.pdb
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\obj\Debug\net8.0-windows\Backpropagation_Activity.Form1.resources
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\obj\Debug\net8.0-windows\Backpropagation_Activity.csproj.GenerateResource.cache
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\obj\Debug\net8.0-windows\Backpropagation_Activity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\obj\Debug\net8.0-windows\Backpropagation_Activity.AssemblyInfoInputs.cache
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\obj\Debug\net8.0-windows\Backpropagation_Activity.AssemblyInfo.cs
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\obj\Debug\net8.0-windows\Backpropagation_Activity.csproj.CoreCompileInputs.cache
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\obj\Debug\net8.0-windows\Backpropagation_Activity.sourcelink.json
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\obj\Debug\net8.0-windows\Backpropagation_Activity.dll
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\obj\Debug\net8.0-windows\refint\Backpropagation_Activity.dll
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\obj\Debug\net8.0-windows\Backpropagation_Activity.pdb
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\obj\Debug\net8.0-windows\Backpropagation_Activity.genruntimeconfig.cache
+C:\Users\Jamiel Kyne Pinca\source\repos\Backpropagation_Activity\Backpropagation_Activity\obj\Debug\net8.0-windows\ref\Backpropagation_Activity.dll
